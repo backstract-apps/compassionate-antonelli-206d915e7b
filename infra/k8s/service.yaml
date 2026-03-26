@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compassionate-antonelli-206d915e7b-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: compassionate-antonelli-206d915e7b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
